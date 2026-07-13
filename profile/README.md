@@ -9,8 +9,6 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/saike-develop?label=Follow&style=social)](https://github.com/saike-develop)
 [![GitHub stars](https://img.shields.io/github/stars/saike-develop?style=social)](https://github.com/saike-develop)
-[![GitHub issues](https://img.shields.io/github/issues/saike-develop?style=flat-square)](https://github.com/saike-develop/issues)
-[![GitHub pull requests](https://img.shields.io/github/issues-pr/saike-develop?style=flat-square)](https://github.com/saike-develop/pulls)
 
 </div>
 
